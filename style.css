@@ -1,0 +1,210 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: white;
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position:fixed;
+  z-index: 1000;
+  width: 100%;
+  left: 0;
+  top: 0;
+  padding: 16px 40px;
+  background-color: grey;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #eab308; /* yellow shade */
+}
+
+/* Hero Section */
+.hero-section {
+  background-color: #fa6915; /* bright yellow */
+  padding: 80px 0;
+}
+
+.hero-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+@media (min-width: 768px) {
+  .hero-container {
+    flex-direction: row;
+  }
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.highlight-name {
+  color: #ffee00; /* deeper yellow */
+}
+
+.intro {
+  margin-top: 20px;
+  font-size: 1.1rem;
+}
+
+.button-group {
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #eab308;
+  color: black;
+}
+
+.btn-primary:hover {
+  background-color: #ca8a04;
+  color: white;
+}
+
+.btn-secondary {
+  border: 2px solid black;
+  color: black;
+  margin-left: 10px;
+}
+
+.btn-secondary:hover {
+  background-color: black;
+  color: white;
+}
+
+/* Hero Image */
+.hero-image img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+@media (min-width: 768px) {
+  .hero-image img {
+    width: 400px;
+    height: 400px;
+  }
+}
+
+/* Section Header */
+.section-header {
+  text-align: center;
+  margin-bottom: 40px; 
+  margin-top: 50px;
+}
+
+.section-header h2 {
+  font-size: 1.875rem;
+  font-weight: bold;
+}
+
+.section-header .underline {
+  height: 4px;
+  width: 80px;
+  background-color: yellow; 
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+.service-card {
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+   justify-content: space-between;
+   padding: 15px;
+}
+
+
+.card{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 450px;
+    box-shadow: 0 6px 7px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-weight: bold;
+}
+
+#contact {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.contact{
+    font-size: large;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.mailImg{
+    width: 30px;
+    display: inline-block;
+}
+
+#about {
+    padding: 0px 25px;
+}
+
+.about-text{
+    margin-bottom: 10px;
+}
+
+.cert-img {
+  display: block;
+  width: 150px;
+  margin-top: 8px;
+  border-radius: 8px;
+}
